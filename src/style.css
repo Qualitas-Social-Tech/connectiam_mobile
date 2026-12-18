@@ -1,0 +1,136 @@
+:root {
+  --app-background: #111b21;
+  --card-background: #222e35;
+  --text-primary: #e9edef;
+  --text-secondary: #8696a0;
+  --accent-color: #00a884;
+  --divider-color: #222d34;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: var(--app-background) !important;
+  color: var(--text-primary);
+}
+
+.app-header {
+  background: var(--card-background);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.user-list {
+  background: var(--app-background);
+}
+
+.user-card {
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  background-color: var(--accent-color);
+  color: var(--text-primary);
+}
+
+.bottom-nav {
+  background-color: var(--card-background);
+  border-top: 1px solid var(--divider-color);
+}
+
+.search-bar {
+  background-color: var(--card-background);
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 8px 16px;
+}
+
+.search-input {
+  background-color: var(--app-background);
+  border: none;
+  border-radius: 8px;
+  color: var(--text-primary);
+  padding: 8px 32px;
+  width: 100%;
+}
+
+.search-input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Thin scrollbar styles */
+.thin-scrollbar {
+  scrollbar-width: thin;  /* Firefox */
+  scrollbar-color: var(--text-secondary) transparent;  /* Firefox */
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  width: 4px;  /* Webkit browsers */
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--text-secondary);
+  border-radius: 4px;
+}
+
+.text-accent-color {
+  color: var(--accent-color) !important;
+  font-weight: 700;
+}
+
+/* Global list styles for chat messages - needed because scoped styles don't always work with v-html */
+.message-text ol {
+  list-style-type: decimal !important;
+  margin-left: 1.5rem !important;
+  margin-bottom: 0.5rem !important;
+  padding-left: 0.5rem !important;
+  display: block !important;
+}
+
+.message-text ul {
+  list-style-type: disc !important;
+  margin-left: 1.5rem !important;
+  margin-bottom: 0.5rem !important;
+  padding-left: 0.5rem !important;
+  display: block !important;
+}
+
+.message-text li {
+  margin-bottom: 0.25rem !important;
+  display: list-item !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Handle rt-Text class specifically */
+.message-text ol li.rt-Text,
+.message-text ul li.rt-Text {
+  display: list-item !important;
+  list-style-position: outside !important;
+}
+
+.message-text li.rt-Text p,
+.message-text li p.rt-Text {
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline !important;
+}

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Connectia\'m</string>
+    <string name="title_activity_main">Connectia\'m</string>
+    <string name="package_name">com.example.connectiam</string>
+    <string name="custom_url_scheme">com.example.connectiam</string>
+    <string name="default_notification_channel_id">connectiam_notifications</string>
+    <string name="default_notification_channel_name">Notifications</string>
+</resources>

@@ -1,0 +1,103 @@
+User Instruction Manual
+
+Welcome to Connectia'm! This manual will guide you through the various features and functionalities of the application.
+
+Table of Contents
+1. Logging In
+2. Main Sections
+3. Chat
+    3.1. Chat Lobby
+    3.2. Conversations
+    3.3. Starting New Conversations
+    3.4. Managing Channels
+4. Community
+    4.1. User Directory
+    4.2. User Profiles
+5. Activities & Calendar
+6. Surveys
+7. Profile
+
+1. Logging In
+
+You can log in to the application using two methods:
+- Phone Number: Enter your phone number to receive a one-time password (OTP) via SMS.
+- Email Address: Enter your registered email and password.
+
+Upon successful login, you will be directed to the main chat screen.
+
+2. Main Sections
+
+The application is organized into several main sections, accessible via the navigation bar at the bottom of the screen:
+- Chat: For all your communication needs.
+- Community: A directory of all users.
+- Activities: To view and manage scheduled events.
+- Calendar: A monthly view of your activities.
+- Surveys: To access and complete assigned surveys.
+- Profile: To manage your personal information.
+
+3. Chat
+
+The chat section is the central hub for all your communications.
+
+3.1. Chat Lobby
+
+The chat lobby is organized into three sections:
+- Unread: Shows conversations with new messages.
+- Channels: Lists all the group conversations you are a part of.
+- Direct Messages: Contains all your one-on-one conversations.
+
+3.2. Conversations
+
+Tapping on any conversation will open the chat screen. Here you can:
+- Send and receive messages.
+- Share images and files.
+- View message history by scrolling up.
+- See user presence indicators (online/offline status).
+- Access conversation details by tapping the header.
+
+3.3. Starting New Conversations
+
+- To start a new group conversation (channel), tap the "+" icon next to the "Channels" section header.
+- To start a new direct message, navigate to the "Community" section, find the user you wish to talk to, and tap the message icon on their profile.
+
+3.4. Managing Channels
+
+From within a channel, you can:
+- View channel members.
+- Add new members (if you have permission).
+- Leave the channel.
+- Mute or unmute channel notifications.
+
+4. Community
+
+The community section provides a directory of all users in the system.
+
+4.1. User Directory
+
+The directory is organized into three tabs:
+- Beneficiaries: Lists all users who receive services.
+- Volunteers: Shows all registered volunteers.
+- Community Agents: Displays a list of all community agents.
+
+You can use the search bar at the top to filter users by name or email.
+
+4.2. User Profiles
+
+Tapping on a user's card will take you to their detailed profile page, where you can view more information and initiate a direct message.
+
+5. Activities & Calendar
+
+- Activities: This section lists all upcoming activities and events. You can view details, see participants, and confirm your attendance.
+- Calendar: Provides a monthly calendar view of all scheduled activities.
+
+6. Surveys
+
+This section lists all surveys that have been assigned to you. You can view survey details, complete them, and submit your responses directly from the app.
+
+7. Profile
+
+The profile section allows you to:
+- View and edit your personal information.
+- Change your profile picture.
+- Adjust notification settings.
+- Log out of the application. 

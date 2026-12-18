@@ -1,0 +1,56 @@
+{
+  "appId": "com.example.connectiam",
+  "appName": "Connectia'm",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https",
+    "allowNavigation": [],
+    "cleartext": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "DARK",
+      "backgroundColor": "#00000000"
+    },
+    "Keyboard": {
+      "resize": "body",
+      "resizeOnFullScreen": true
+    },
+    "PushNotifications": {
+      "presentationOptions": []
+    },
+    "App": {
+      "appUrlOpen": {
+        "enabled": true
+      }
+    },
+    "Filesystem": {
+      "readdir": true,
+      "rmdir": true,
+      "mkdir": true,
+      "stat": true,
+      "appendFile": true,
+      "deleteFile": true,
+      "readFile": true,
+      "writeFile": true
+    }
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": true
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#ffffff",
+    "webContentsDebuggingEnabled": true,
+    "allowsLinkPreview": false,
+    "useUserInterfaceStyle": true,
+    "scrollEnabled": true
+  }
+} 
